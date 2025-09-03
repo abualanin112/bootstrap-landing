@@ -1,3 +1,3 @@
 function showMessage() {
-  alert("Hello from Version 1!");
+  alert("This is Version 2!");
 }

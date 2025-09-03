@@ -9,3 +9,8 @@ button {
   margin-top: 10px;
   cursor: pointer;
 }
+
+button:hover {
+  background-color: #4caf50;
+  color: white;
+}
